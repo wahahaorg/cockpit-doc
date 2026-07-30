@@ -1,0 +1,19 @@
+{
+  "apps": [
+    {
+      "appId": "cli_aad8452161789bc8",
+      "appSecret": {
+        "source": "keychain",
+        "id": "appsecret:cli_aad8452161789bc8"
+      },
+      "brand": "feishu",
+      "lang": "zh_cn",
+      "users": [
+        {
+          "userOpenId": "ou_2f32b8a3ea01f5ecf692f1cacadffe6d",
+          "userName": "项"
+        }
+      ]
+    }
+  ]
+}
